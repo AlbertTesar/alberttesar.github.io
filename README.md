@@ -1,8 +1,8 @@
 # alberttesar.github.io
 
-Практические лабораторные работы 0, 1 и 2.1 по CDN, вариант 12.
+Практические лабораторные работы 0, 1, 2.1, 2.2 и 3.1-3.4 по CDN, вариант 12.
 
-Alb Pay - документация платёжного шлюза. Сайт статический; реальные платежи не выполняются.
+Alb Pay - документация вымышленного платёжного шлюза. Реальные платежи не выполняются.
 
 ## GitHub Pages
 
@@ -18,9 +18,15 @@ Alb Pay - документация платёжного шлюза. Сайт с�
 - В DigitalPlat указаны nameserver'ы Cloudflare: boyd.ns.cloudflare.com и lorna.ns.cloudflare.com.
 - Файл CNAME в корне репозитория подключает домен к GitHub Pages.
 
-Проверка 01.12.2026: https://albpay.dpdns.org/ отвечает с HTTP 200, Server: cloudflare и CF-RAY. Для /style.css первый GET вернул CF-Cache-Status: MISS, повторный GET - HIT. Главная HTML-страница возвращает DYNAMIC. Для проверки откройте F12 → Network, обновите страницу и посмотрите Remote Address и заголовки запроса.
+Проверка 01.12.2026: сайт отвечает HTTP 200 через Cloudflare. CSS после прогрева отдаётся с CF-Cache-Status: HIT, главная HTML-страница возвращает DYNAMIC.
 
-Схема использует бесплатные варианты GitHub Pages, DigitalPlat Domains и Cloudflare Free. Путь запроса: Client → Edge → Origin.
+## Лабораторные 2.2 и 3.1-3.4
+
+- [Практикум и демонстрации](labs/)
+- [Результаты измерений](labs/report.md)
+- [Настройки безопасности Cloudflare](SECURITY_CONFIG.md)
+
+Сайт и конфигурация используют бесплатные варианты GitHub Pages, DigitalPlat Domains и Cloudflare Free. Путь запроса: Client → Edge → Origin.
 
 ## Структура
 
@@ -28,5 +34,5 @@ Alb Pay - документация платёжного шлюза. Сайт с�
 - about/index.html и blog/post1.html - страницы в подкаталогах с относительными путями;
 - docs/ - справочник по платежам, тестовым сценариям и webhooks;
 - docs/data/test-cards.json - фиктивные токены;
-- docs/assets/diagram.svg - схема платежного потока;
+- docs/assets/diagram.svg - схема платёжного потока;
 - images/test.svg - схема Client → Edge → Origin для практической части CDN.

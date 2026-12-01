@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Практические лабораторные по CDN для Alb Pay.">
+  <title>Alb Pay - практикум CDN</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site-header"><a class="brand" href="../index.html">Alb <strong>Pay</strong></a>
+<nav aria-label="Основная навигация"><a href="../index.html">Главная</a><a href="../docs/">Документация</a><a href="../about/">О проекте</a></nav></header>
+<main class="content">
+<p class="eyebrow">Практика CDN · вариант 12</p>
+<h1>Лабораторные 2.2 и 3.1-3.4</h1>
+<p>Кэширование, фильтры WAF, анализ трафика и динамический запрос через Cloudflare.</p>
+<section class="panel">
+<h2>Демонстрации</h2>
+<ul>
+<li><a href="2-2-cache/">Лабораторная 2.2 - состояние кэша до и после очистки</a></li>
+<li><a href="../api/time">Лабораторная 3.3 - динамический ответ без кэширования</a></li>
+<li><a href="report.md">Результаты измерений и выводы</a></li>
+<li><a href="../SECURITY_CONFIG.md">Настройки безопасности Cloudflare</a></li>
+</ul>
+</section>
+<section class="panel">
+<h2>Путь запроса</h2>
+<p>Client → Edge → Origin. Статика может приходить из кэша Cloudflare; динамический endpoint обращается к origin на каждый запрос.</p>
+<img src="../images/test.svg" alt="Client, Edge Cloudflare и Origin GitHub Pages">
+</section>
+</main>
+<footer class="site-footer">Учебный проект Alb Pay. Платежи не выполняются.</footer>
+</body>
+</html>
