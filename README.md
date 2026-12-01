@@ -13,3 +13,4 @@
 - docs/ — справочник по платежам, тестовым сценариям и webhooks;
 - docs/data/test-cards.json — фиктивные токены;
 - docs/assets/diagram.svg — схема платежного потока.
+- images/test.svg — схема Client → Edge → Origin для практической части CDN.
