@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Учебный пример кэширования CSS через Cloudflare CDN.">
+  <title>Alb Pay - проверка кэша CDN</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top"><a href="../../index.html" class="brand">Alb <strong>Pay</strong></a><span>Практика CDN / 2.2</span></header>
+  <main>
+    <p class="eyebrow">Лабораторная 2.2 · Кэширование</p>
+    <h1>Проверка кэша на Edge</h1>
+    <p class="intro">Содержимое карточки и цвет фона задаёт отдельный CSS-файл. Сначала запрос прогревает кэш Cloudflare, затем изменение на Origin становится видно после очистки.</p>
+    <section class="demo">
+      <span class="tag">СТАТИЧЕСКИЙ CSS</span>
+      <h2 id="edition" aria-label="Версия оформления"></h2>
+      <p>Если браузер получает эту версию из кэша, повторный запрос показывает <code>CF-Cache-Status: HIT</code>.</p>
+      <div class="swatch"><span class="dot"></span><span>Цвет фона, заданный на Origin</span></div>
+    </section>
+    <p class="back"><a href="../../index.html">← Вернуться к Alb Pay</a></p>
+  </main>
+  <footer>Учебная демонстрация. Платежи не выполняются.</footer>
+</body>
+</html>
