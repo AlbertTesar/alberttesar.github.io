@@ -1,0 +1,13 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Быстрый старт - Alb Pay</title><link rel="stylesheet" href="../style.css"></head><body><header class="site-header"><a class="brand" href="../index.html">Alb <strong>Pay</strong></a><nav><a href="../index.html">Главная</a><a href="index.html">Документация</a><a href="test-cards.html">Тестовые сценарии</a></nav></header><main class="content"><p class="eyebrow">01 / интеграция</p><h1>Быстрый старт</h1><p>Секретный ключ хранится на сервере магазина и никогда не помещается в HTML или JavaScript браузера.</p><pre><code>POST https://api.sferapay.example/v1/payments
+Authorization: Bearer sk_test_REPLACE_ME
+Idempotency-Key: order-1042
+Content-Type: application/json
+
+{
+  "amount": 149000,
+  "currency": "RUB",
+  "payment_method": {
+    "type": "card_token",
+    "token": "tok_demo_approved"
+  }
+}</code></pre><p>Сумма передаётся в минимальных единицах: 149000 означает 1490,00 ₽. Адрес и ключ вымышлены, запрос не ведёт к реальному сервису.</p><p><a href="test-cards.html">Проверить локальное демо →</a></p></main><footer>Учебный пример · Реальных транзакций нет</footer></body></html>

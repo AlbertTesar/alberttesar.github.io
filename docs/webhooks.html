@@ -1,0 +1,9 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Webhooks - Alb Pay</title><link rel="stylesheet" href="../style.css"></head><body><header class="site-header"><a class="brand" href="../index.html">Alb <strong>Pay</strong></a><nav><a href="../index.html">Главная</a><a href="index.html">Документация</a><a href="payments.html">Платежи</a></nav></header><main class="content"><p class="eyebrow">04 / события</p><h1>Webhooks</h1><p>Событие сообщает серверу магазина об изменении платежа. Подтверждайте заказ только после проверки подписи и идентификатора операции.</p><pre><code>{
+  "id": "evt_demo_71c2",
+  "type": "payment.succeeded",
+  "data": {
+    "payment_id": "pay_demo_8f31",
+    "amount": 149000,
+    "currency": "RUB"
+  }
+}</code></pre><h2>Проверка подписи</h2><p>В реальной интеграции магазин пересчитывает HMAC-SHA256 по исходному телу запроса и секрету webhook на сервере. Секрет нельзя помещать в HTML или JavaScript.</p><p>При временной недоступности endpoint событие может быть отправлено повторно. Обрабатывайте event ID идемпотентно.</p></main><footer>Учебный пример · Реальных транзакций нет</footer></body></html>
