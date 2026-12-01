@@ -1,0 +1,8 @@
+{
+  "notice": "Синтетические токены для учебной симуляции; PAN и CVC не используются.",
+  "scenarios": [
+    {"id":"approved","label":"Оплата одобрена","token":"tok_demo_approved","status":"succeeded","http_status":200,"description":"Тестовый платёж завершён."},
+    {"id":"declined","label":"Отказ эмитента","token":"tok_demo_declined","status":"declined","http_status":402,"description":"Заказ нельзя помечать как оплаченный."},
+    {"id":"authentication","label":"Нужно подтверждение","token":"tok_demo_3ds","status":"requires_action","http_status":200,"description":"Требуется дополнительное действие клиента."}
+  ]
+}
