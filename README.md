@@ -18,7 +18,7 @@ Alb Pay - документация платёжного шлюза. Сайт с�
 - В DigitalPlat указаны nameserver'ы Cloudflare: boyd.ns.cloudflare.com и lorna.ns.cloudflare.com.
 - Файл CNAME в корне репозитория подключает домен к GitHub Pages.
 
-После обновления сертификата проверьте сайт по адресу https://albpay.dpdns.org/. Во вкладке Network браузера проверьте Remote Address и заголовки ответа Cloudflare. Повторный запрос к статическому ресурсу должен показывать CF-Cache-Status: HIT.
+Проверка 01.12.2026: https://albpay.dpdns.org/ отвечает с HTTP 200, Server: cloudflare и CF-RAY. Для /style.css первый GET вернул CF-Cache-Status: MISS, повторный GET - HIT. Главная HTML-страница возвращает DYNAMIC. Для проверки откройте F12 → Network, обновите страницу и посмотрите Remote Address и заголовки запроса.
 
 Схема использует бесплатные варианты GitHub Pages, DigitalPlat Domains и Cloudflare Free. Путь запроса: Client → Edge → Origin.
 
